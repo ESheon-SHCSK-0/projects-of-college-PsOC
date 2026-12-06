@@ -1,5 +1,0 @@
-.gradle/
-build/
-data/*.db*
-!.gitkeep
-.idea/

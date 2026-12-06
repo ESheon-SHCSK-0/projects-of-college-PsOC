@@ -1,9 +1,0 @@
-.gradle/
-build/
-out/
-*.log
-data/
-.env
-.DS_Store
-.idea/
-*.iml
