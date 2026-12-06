@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:background="@drawable/bg_card" android:padding="12dp" android:layout_marginBottom="8dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/tvProductName" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="商品名称" android:textSize="15sp"
+            android:textStyle="bold" />
+        <TextView android:id="@+id/tvProductPrice" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="￥0.00" android:textSize="14sp"
+            android:textColor="@color/red_price" android:layout_marginTop="4dp" />
+    </LinearLayout>
+    <Button android:id="@+id/btnEditProduct" android:layout_width="wrap_content"
+        android:layout_height="36dp" android:text="修改" android:textSize="13sp" />
+    <Button android:id="@+id/btnDeleteProduct" android:layout_width="wrap_content"
+        android:layout_height="36dp" android:text="删除" android:textSize="13sp" android:layout_marginStart="4dp" />
+</LinearLayout>

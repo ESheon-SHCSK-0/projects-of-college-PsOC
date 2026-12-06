@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:background="@color/page_background" android:padding="32dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="商家中心" android:textSize="30sp" android:textStyle="bold"
+        android:textColor="@color/brand_dark" android:layout_marginTop="80dp" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="登录管理你的店铺与商品" android:textSize="14sp" android:textColor="@color/ink_500"
+        android:layout_marginTop="8dp" android:layout_marginBottom="48dp" />
+
+    <EditText android:id="@+id/etUsername" android:layout_width="match_parent"
+        android:layout_height="52dp" android:hint="用户名" android:background="@drawable/bg_input"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:singleLine="true" />
+
+    <EditText android:id="@+id/etPassword" android:layout_width="match_parent"
+        android:layout_height="52dp" android:hint="密码" android:background="@drawable/bg_input"
+        android:paddingStart="16dp" android:paddingEnd="16dp" android:inputType="textPassword"
+        android:layout_marginTop="16dp" />
+
+    <Button android:id="@+id/btnLogin" android:layout_width="match_parent"
+        android:layout_height="52dp" android:text="登录" android:background="@drawable/bg_button"
+        android:textColor="@color/white" android:textSize="17sp" android:layout_marginTop="32dp" />
+
+    <TextView android:id="@+id/tvSmsLogin" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="手机号验证码登录"
+        android:textColor="@color/brand_dark" android:textSize="15sp" android:layout_marginTop="12dp" />
+
+    <TextView android:id="@+id/tvToRegister" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="还没有账号？立即注册"
+        android:textColor="@color/brand_dark" android:textSize="15sp" android:layout_marginTop="24dp" />
+</LinearLayout>

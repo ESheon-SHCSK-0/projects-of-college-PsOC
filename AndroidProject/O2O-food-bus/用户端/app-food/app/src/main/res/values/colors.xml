@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============ 品牌主色 · 薄荷青 (Mint) ============ -->
+    <!-- 视觉主色：填充、图标、进度、强调线 -->
+    <color name="brand">#0E9C84</color>
+    <!-- 深色主色：文字与链接，白底对比度 ≥4.5:1 (WCAG AA) -->
+    <color name="brand_dark">#0A7D69</color>
+    <!-- 浅色主色：选中态背景、标签底 -->
+    <color name="brand_light">#E4F5F0</color>
+    <color name="brand_lighter">#F3FBF8</color>
+
+    <!-- 兼容旧引用：primary_red 现指向薄荷青主色 -->
+    <color name="primary_red">@color/brand</color>
+    <color name="primary_red_light">@color/brand_light</color>
+
+    <!-- ============ 页面与表面 ============ -->
+    <!-- 极浅薄荷米白：页面底色，与白色卡片形成柔和层次 -->
+    <color name="page_background">#F5F9F7</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="divider">#E7EFEC</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_90">#e5ffffff</color>
+    <color name="white_80">#ccffffff</color>
+    <color name="white_50">#7fffffff</color>
+
+    <!-- ============ 文字层级 · 深墨青灰（比纯黑柔和） ============ -->
+    <color name="ink_900">#1C2B28</color>
+    <color name="ink_700">#465B56</color>
+    <color name="ink_500">#798C87</color>
+    <color name="ink_300">#A9B8B4</color>
+
+    <!-- 兼容旧引用：black_x 系列重映射到深墨青灰透明度 -->
+    <color name="black">@color/ink_900</color>
+    <color name="black_90">#E61C2B28</color>
+    <color name="black_80">#CC1C2B28</color>
+    <color name="black_70">#B31C2B28</color>
+    <color name="black_60">#991C2B28</color>
+    <color name="black_50">#7A1C2B28</color>
+    <color name="black_40">#661C2B28</color>
+    <color name="black_30">#4D1C2B28</color>
+    <color name="black_20">#331C2B28</color>
+    <color name="black_15">#261C2B28</color>
+    <color name="black_10">#1A1C2B28</color>
+    <color name="black_5">#0D1C2B28</color>
+
+    <!-- ============ 语义色 ============ -->
+    <!-- 价格暖珊瑚：与薄荷青互补，保持食欲感但不刺眼 -->
+    <color name="red_price">#E8603C</color>
+    <color name="link_text">@color/brand_dark</color>
+    <!-- 标签暖橙 -->
+    <color name="product_label">#E8913C</color>
+    <color name="warning">#E8913C</color>
+    <color name="success">#0E9C84</color>
+    <color name="error">#D94A4A</color>
+</resources>
